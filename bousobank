@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>BoursoBank – Banque en ligne sans frais | Partenaire</title>
+<meta name="description" content="Découvrez BoursoBank, la banque en ligne simple, rapide et sans frais. Ouvrez votre compte en quelques minutes.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial, sans-serif; margin:0; background:#f7f7f7; color:#333; }
+header { background:#111; color:#fff; padding:40px 20px; text-align:center; }
+section { padding:40px 20px; max-width:900px; margin:auto; background:#fff; margin-bottom:20px; }
+h1, h2 { color:#111; }
+.btn {
+display:inline-block;
+background:#e60023;
+color:#fff;
+padding:15px 25px;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+margin-top:20px;
+}
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:20px; }
+footer { text-align:center; font-size:14px; padding:20px; color:#666; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>BoursoBank : la banque en ligne simple et sans frais</h1>
+<p>Site partenaire – Découvrez les offres BoursoBank pour le grand public</p>
+<a class="btn" href="VOTRE_LIEN_AFFILIE" target="_blank">Ouvrir un compte BoursoBank</a>
+</header>
+
+<section>
+<h2>Pourquoi choisir BoursoBank ?</h2>
+<div class="grid">
+<div>✅ Carte bancaire gratuite (sous conditions)</div>
+<div>✅ Aucun frais inutiles</div>
+<div>✅ Application mobile intuitive</div>
+<div>✅ Banque 100 % en ligne</div>
+</div>
+</section>
+
+<section>
+<h2>Une alternative aux banques traditionnelles</h2>
+<p>
+Les banques classiques imposent souvent des frais élevés et des démarches longues.
+BoursoBank propose une expérience moderne, simple et économique, accessible à tous.
+</p>
+<a class="btn" href="VOTRE_LIEN_AFFILIE" target="_blank">Découvrir les offres BoursoBank</a>
+</section>
+
+<section>
+<h2>Services disponibles</h2>
+<ul>
+<li>Compte bancaire en ligne avec IBAN français</li>
+<li>Cartes bancaires adaptées à votre profil</li>
+<li>Épargne et placements</li>
+<li>Gestion complète depuis votre mobile</li>
+</ul>
+</section>
+
+<section>
+<h2>Sécurité & confiance</h2>
+<p>
+BoursoBank est une banque française reconnue, avec des millions de clients.
+Vos dépôts sont protégés et toutes les opérations sont sécurisées.
+</p>
+</section>
+
+<section>
+<h2>Passez à une banque moderne dès aujourd’hui</h2>
+<p>
+Rejoignez une banque en ligne pensée pour le quotidien,
+sans frais cachés et sans contraintes.
+</p>
+<a class="btn" href="VOTRE_LIEN_AFFILIE" target="_blank">Ouvrir mon compte maintenant</a>
+</section>
+
+<footer>
+<p>Site partenaire indépendant – Non affilié officiellement à BoursoBank</p>
+<p>Les liens présents sur ce site peuvent être des liens d’affiliation</p>
+</footer>
+
+</body>
+</html>
